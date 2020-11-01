@@ -1,4 +1,3 @@
-# Menu 
 ## Main Modes
 Modes are currently selected between by using a toggle switch
 
