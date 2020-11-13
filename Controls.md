@@ -6,13 +6,12 @@ Modes are currently toggled between by using the button of the top encoder
 		|Vel:127         |
 		|Oct:10  Note:A# |
 		|----------------|
-* Sequencer mode will show last note, bpm, play state, and step index
 
 		Sequencer mode main screen
 		|----------------|
 		|BPM:150    >    |
 		|Note:G#         |
-                |[][][][][][][][]|
+		|[][][][][][][][]|
 		|----------------|
 
 ### Keypad
