@@ -15,18 +15,23 @@ Modes are currently toggled between by using the button of the top encoder
 		|----------------|
 
 ### Keypad
-* Change base octave of keyboard
+* Change base octave of keyboard : Encoder 1
 	*  10 octave range
-* Change default velocity
+* Change default velocity : Encoder 2
 	* Values between 0 and 127
 
 ### Sequencer
-* Set tempo
-	* Valid between 50 and 200 BPM
-* Set note length
-	* Set length as percentage of quarter note tempo
-* Set step note 
+If playing
+* Set tempo : Encoder 1
+	* Valid between 50 and 200 BPM, mapped to top encoder
+* Set note length : Encoder 2
+	* Set length as percentage of quarter note tempo, mapped to bottom encoder
+
+If stopped
+* Set sequencer step : Encoder 1
+	* 8 steps
+* Set step note : Encoder 2
 	*  Valid notes between 0 and 127
 * Start / stop sequencer playback
-	* Will be done with short press of encoder button when on the sequencer mode main screen
+	* Will be done with short press of encoder button when on the sequencer mode screen
 
